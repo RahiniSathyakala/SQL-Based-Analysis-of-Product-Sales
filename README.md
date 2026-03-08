@@ -153,3 +153,17 @@ SQL-based analysis is an essential skill for data analysts because it enables ef
 - Window Functions
 - Database Analysis
 - Python Database Connectivity
+
+---
+
+## Output
+<img width="1089" height="1020" alt="Image" src="https://github.com/user-attachments/assets/0b7ebafd-e9a7-46b7-a634-be8f3d72db7e" />
+<img width="1102" height="1020" alt="Image" src="https://github.com/user-attachments/assets/33d78080-f8c6-469c-978e-b637f0e05499" />
+<img width="1090" height="1020" alt="Image" src="https://github.com/user-attachments/assets/da327cd1-6e51-4ff7-be09-3c04bda4ea0e" />
+<img width="1100" height="1020" alt="Image" src="https://github.com/user-attachments/assets/06332671-4a73-4286-aa78-78bf4f4aabbb" />
+<img width="1102" height="1020" alt="Image" src="https://github.com/user-attachments/assets/20bd1457-3709-4ced-99b9-0f4e62e3f222" />
+<img width="1097" height="1020" alt="Image" src="https://github.com/user-attachments/assets/eb066083-6f65-4aa7-889e-7366117afa24" />
+<img width="1100" height="1020" alt="Image" src="https://github.com/user-attachments/assets/c75d12e1-cc6b-410e-b975-117360d2f3c0" />
+<img width="1112" height="1020" alt="Image" src="https://github.com/user-attachments/assets/6ace298b-f48a-4bd4-8fd1-b705a427fa75" />
+
+---
